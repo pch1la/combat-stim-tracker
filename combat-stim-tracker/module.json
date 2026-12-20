@@ -2,7 +2,7 @@
   "id": "combat-stim-tracker",
   "title": "Combat Stimulant & Addiction Tracker",
   "description": "Приватный трекер боевого стимулятора, зависимости, ломки и чередующихся скилчек-мини-игр для одного игрока и Мастера (Foundry v14 / dnd5e 6+).",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "compatibility": {
     "minimum": "13",
     "verified": "14"
