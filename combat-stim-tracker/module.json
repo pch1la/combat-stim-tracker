@@ -1,0 +1,32 @@
+{
+  "id": "combat-stim-tracker",
+  "title": "Combat Stimulant & Addiction Tracker",
+  "description": "Приватный трекер боевого стимулятора, зависимости, ломки и чередующихся скилчек-мини-игр для одного игрока и Мастера (Foundry v14 / dnd5e 6+).",
+  "version": "1.0.0",
+  "compatibility": {
+    "minimum": "13",
+    "verified": "14"
+  },
+  "authors": [
+    {
+      "name": "Custom GM Module"
+    }
+  ],
+  "relationships": {
+    "systems": [
+      {
+        "id": "dnd5e",
+        "type": "system",
+        "compatibility": {
+          "minimum": "4.0.0"
+        }
+      }
+    ]
+  },
+  "esmodules": [
+    "scripts/stim-tracker.mjs"
+  ],
+  "styles": [
+    "styles/stim-tracker.css"
+  ]
+}
